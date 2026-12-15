@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="s" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="48" height="48" fill="#0B0B0C"/><rect width="22" height="48" fill="#F5F1EA"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#E8B04B"/>
+  <g transform="translate(256 270) scale(1) translate(-256 -270)">
+    <rect x="112" y="232" width="288" height="176" rx="24" fill="#0B0B0C"/>
+    <rect x="128" y="246" width="256" height="34" rx="6" fill="url(#s)"/>
+    <rect x="144" y="306" width="120" height="16" rx="8" fill="#E8B04B"/>
+    <rect x="144" y="340" width="80" height="12" rx="6" fill="#F5F1EA" opacity="0.6"/>
+    <circle cx="340" cy="342" r="22" fill="none" stroke="#FF8A6B" stroke-width="10"/>
+    <g transform="rotate(-16 118 222)">
+      <rect x="112" y="170" width="288" height="50" rx="12" fill="#0B0B0C"/>
+      <rect x="126" y="180" width="260" height="30" rx="6" fill="url(#s)"/>
+    </g>
+    <circle cx="124" cy="224" r="14" fill="#0B0B0C"/>
+  </g>
+</svg>
