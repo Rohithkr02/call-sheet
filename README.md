@@ -2,7 +2,7 @@
 
 A small web app for building a film **call sheet**, the one page that tells everyone on a shoot where to be and when, and sharing it to every phone on set.
 
-**Live link:** https://call-sheet-one.vercel.app
+**Live link:** https://call-sheet-rose.vercel.app/
 
 ## What it does
 
@@ -80,14 +80,6 @@ A few decisions worth calling out:
 - **Offline**: the service worker serves build files cache-first (their names change every deploy, so they're never stale) and pages network-first, falling back to the cache. A new deploy shows up straight away, and the app still opens with no signal. Share links keep working offline because the data is in the link itself.
 - **The timeline is hidden in print**: it repeats the Scenes and Cast lists, and leaving it out keeps the printout on one page.
 
-## Screenshots
-
-_Add screenshots here: editor, call sheet on a phone, share sheet, printed PDF._
-
-## How I used AI tools
-
-_To fill in._
-
 ## What I cut / what I'd do next
 
 - **Real AI parsing** of messy scene lists and script breakdowns (the current parser is rule-based on purpose: no API keys, predictable, testable).
@@ -97,6 +89,3 @@ _To fill in._
 - **Real PDF export** (generated file) instead of relying on the browser's print dialog.
 - **Cloud sync**, so the AD's edits reach everyone without re-sharing the link.
 
-## Time spent
-
-_To fill in._
